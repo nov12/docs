@@ -61,6 +61,7 @@ CN|DeepSeek|https://api.deepseek.com/v1/models
 CN|Qwen China|https://dashscope.aliyuncs.com/compatible-mode/v1/models
 CN|Qwen Singapore|https://dashscope-intl.aliyuncs.com/compatible-mode/v1/models
 CN|Qwen US|https://dashscope-us.aliyuncs.com/compatible-mode/v1/models
+CN|Alibaba Bailian Coding|https://coding.dashscope.aliyuncs.com/v1/models
 CN|Kimi China|https://api.moonshot.cn/v1/models
 CN|Kimi Global|https://api.moonshot.ai/v1/models
 CN|Zhipu GLM|https://open.bigmodel.cn/api/paas/v4/models
@@ -74,6 +75,7 @@ CN|Baidu Qianfan|https://qianfan.baidubce.com/v2/models
 CN|Tencent Hunyuan|https://api.hunyuan.cloud.tencent.com/v1/models
 CN|Xiaomi MiMo|https://api.xiaomimimo.com/v1/models
 CN|SenseNova|https://api.sensenova.cn/v1/llm/models
+CN|StepFun|https://api.stepfun.com/v1/models
 EU|Mistral AI|https://api.mistral.ai/v1/models
 EU|Scaleway|https://api.scaleway.ai/v1/models
 EU|Nebius|https://api.tokenfactory.nebius.com/v1/models
@@ -87,6 +89,7 @@ OTHER|Sarvam AI|https://api.sarvam.ai/
 OTHER|OpenCode Zen|https://opencode.ai/zen/v1/models
 OTHER|OpenCode Go|https://opencode.ai/zen/go/v1/models
 OTHER|OpenKodo|https://api.openkodo.dev/v1/
+OTHER|Command Code|https://api.commandcode.ai/provider/v1/models
 OTHER|Novita|https://api.novita.ai/v3/openai/models
 OTHER|Chutes|https://llm.chutes.ai/v1/models
 OTHER|Featherless|https://api.featherless.ai/v1/models
