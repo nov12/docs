@@ -1,0 +1,119 @@
+# 内容：内容：AI平台-国外
+# 数量：55条
+
+# 关键词匹配 (Keyword)
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,antigravity
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,openai
+
+# OpenAI & ChatGPT
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,client-api.arkoselabs.com
+DOMAIN-SUFFIX,events.statsigapi.net
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,sora.com
+
+# Anthropic & Claude
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+
+# Google AI (Gemini / NotebookLM)
+DOMAIN,ai.google.dev
+DOMAIN,aistudio.google.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+
+# Microsoft & xAI & Meta & Mistral
+DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,ai.azure.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,x.ai
+
+# AI 编程与自主 Agent
+DOMAIN,api.githubcopilot.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN-SUFFIX,ampcode.com
+DOMAIN-SUFFIX,augmentcode.com
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,cline.bot
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,commandcode.ai
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net
+DOMAIN-SUFFIX,jetbrains.ai
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,openkodo.ai
+DOMAIN-SUFFIX,openkodo.com
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,sourcegraph.com
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,windsurf.com
+
+# 大模型 API 推理与聚合平台
+DOMAIN,api.groq.com
+DOMAIN,api.together.xyz
+DOMAIN,console.groq.com
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,sambanova.ai
+
+# 图像 / 视频 / 音频生成
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,luma.ai
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,udio.com
+
+# 中国厂商海外版 / 国际站
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,hailuoai.video
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,klingai.com
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,trae.ai
+DOMAIN-SUFFIX,vidu.com
+DOMAIN-SUFFIX,z.ai
+
+# 通用认证服务
+DOMAIN-SUFFIX,auth0.com
